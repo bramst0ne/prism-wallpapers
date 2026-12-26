@@ -1,5 +1,7 @@
 # Prism Wallpapers
 
+> **Looking for the latest version?** Development continues in **[Facet by PRSM Studio](https://github.com/prsmstudio/facet)** — the unified successor to Prism Wallpapers with one renderer, JSON presets, a local Studio UI and periodic generations. Current media lives on the [`media` branch](https://github.com/prsmstudio/facet/tree/media/collections) and is served from `https://cdn.jsdelivr.net/gh/prsmstudio/facet@media/collections/...`. The collections in this repository are kept as the original archive.
+
 An advanced automation suite for creating luxury media backdrops and logo cards. Designed to construct perfectly balanced, visually high-end brand assets using custom visual math, dynamic perspective warping, and spatial gradient mesh engines.
 
 ![Nuvio Media Backdrop](https://github.com/bramst0ne/prism-wallpapers/blob/main/collections/networks/213-netflix/backdrops/t2_flat_4k.jpg)
